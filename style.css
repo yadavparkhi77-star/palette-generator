@@ -1,0 +1,44 @@
+.titleContainer {
+
+    display: flex;
+    align-items: baseline;
+}
+
+.circle {
+    border-radius: 20px 20px 20px 20px;
+    height: 13px;
+    width: 13px;
+
+}
+
+#circle1 {
+    background-color: aliceblue;
+    color: aliceblue;
+}
+
+#circle2 {
+    background-color: rgb(236, 176, 158);
+    color: rgb(236, 176, 158);
+}
+
+#circle3 {
+    background-color: rgb(235, 104, 16);
+}
+
+#circle4 {
+    background-color: rgb(120, 46, 26);
+}
+
+#circle5 {
+    background-color: rgb(79, 23, 4);
+}
+
+.trays {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    background-color: bisque;
+    margin:10px 10px 10px 10px;
+    height:500px;
+    width:95%;
+
+}
