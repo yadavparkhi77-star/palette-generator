@@ -1,5 +1,13 @@
+main{
+    display:grid;
+    justify-self: center;
+    width:80%;
+    border: 5px solid rgb(244, 192, 159);
+    border-radius: 10px;
+}
 .titleContainer {
-
+    margin-left: 0.5em;
+    margin-top: 1em;;
     display: flex;
     align-items: baseline;
 }
@@ -12,13 +20,11 @@
 }
 
 #circle1 {
-    background-color: aliceblue;
-    color: aliceblue;
+    background-color: rgb(255, 255, 255);
 }
 
 #circle2 {
     background-color: rgb(236, 176, 158);
-    color: rgb(236, 176, 158);
 }
 
 #circle3 {
@@ -32,13 +38,32 @@
 #circle5 {
     background-color: rgb(79, 23, 4);
 }
+.palette{
 
+}
 .trays {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
-    background-color: bisque;
+    
     margin:10px 10px 10px 10px;
     height:500px;
-    width:95%;
+    width:97%;
+    gap:10px;
+}
 
+#tray1 {
+   border: 5px white;
+   background-color: bisque;
+}
+#tray2 {
+   border: 5px white;
+   background-color: bisque;
+}
+#tray3 {
+   border: 5px white;
+   background-color: bisque;
+}
+#tray4 {
+   border: 5px white;
+   background-color: bisque;
 }
