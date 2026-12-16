@@ -3,8 +3,8 @@ function generatePalette() {
     let colours = [];
     let n = 4;
     for (let i = 0; i < n; i++) {
-        let nextColour = (baseHue + (i * 10)) % 360;
-        colours[i] = `hsl(${nextColour},70%,50%)`;
+        let nextColour = (baseHue + (i * 20)) % 360;
+        colours[i] = `hsl(${nextColour},60%,45%)`;
     }
     console.log(colours);
     let trays=document.querySelectorAll("#tray1,#tray2,#tray3,#tray4");
