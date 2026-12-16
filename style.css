@@ -2,7 +2,7 @@ main{
     display:grid;
     justify-self: center;
     width:60%;
-    border: 5px solid rgb(244, 192, 159);
+    border: 5px solid rgb(0, 0, 0);
     border-radius: 10px;
 }
 .titleContainer {
@@ -41,11 +41,14 @@ main{
 .trays {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
-    
     margin:10px 10px 10px 10px;
     height:500px;
     width:97%;
     gap:10px;
+}
+
+.tray{
+    border-radius: 5px;
 }
 
 #tray1 {
